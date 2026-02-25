@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "userId": 3,
+    "content": "Salut Alice Dupont",
+    "createdAt": "2026-02-24T10:20:00.000Z"
+  },
+   {
+    "id": 2,
+    "userId":53,
+    "content": "Salut Jimmy ",
+    "createdAt": "2026-05-24T10:20:00.000Z"
+  },
+  {
+    "id": 3,
+    "userId": 3,
+    "content": "Salut Alice ",
+    "createdAt": "2026-02-24T10:20:00.000Z"
+  }
+]
